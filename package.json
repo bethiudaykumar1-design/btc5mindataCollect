@@ -1,0 +1,17 @@
+{
+  "name": "polymarket-btc-tracker",
+  "version": "1.0.0",
+  "description": "Continuously monitors Polymarket BTC 5-min market and stores results in PostgreSQL",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js",
+    "dev": "node --watch src/main.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "pg": "^8.12.0",
+    "winston": "^3.13.0"
+  }
+}

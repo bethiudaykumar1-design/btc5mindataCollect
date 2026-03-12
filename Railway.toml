@@ -1,0 +1,8 @@
+[build]
+builder = "dockerfile"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+# Worker service — no HTTP healthcheck needed
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 10
